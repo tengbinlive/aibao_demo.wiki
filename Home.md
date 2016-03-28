@@ -1,15 +1,13 @@
 #Welcome to the aibao_demo
 
+
         
 #aibao
 
-[download  apk](http://fir.im/5xv4)
-
-[download  apk](https://github.com/tengbinlive/aibao_demo/blob/master/python_tool/app-alpha-unaligned.apk?raw=true)
+[download  apk](http://fir.im/5xv5)
 
 ![download](https://github.com/tengbinlive/aibao_demo/blob/master/image/download.png)
 
-###效果图:
 
 ![](https://github.com/tengbinlive/aibao_demo/blob/master/image/demo.gif)                       ![](https://github.com/tengbinlive/aibao_demo/blob/master/image/demo2.gif)
 
@@ -19,9 +17,9 @@
 
 ###build
 
-    debug 调试版本
-    alpha 测试版本
-    release 发布版本
+    debug 调试版
+    alpha 测试版
+    release 发布版
     
     配置api
     buildConfigField "String", "API_HOST", "\"http://www.mytian.com.cn/\""//API Host 
@@ -97,5 +95,3 @@ python_tool为渠道统计，多渠道打包用(需Python环境)
 5.三星系列APP需要
 
     debuggable false
-
- 
